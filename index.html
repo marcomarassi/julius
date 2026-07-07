@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JULIUS TRAVELLA | Official Country Music Artist</title>
+    <meta name="description" content="Il sito ufficiale di JULIUS TRAVELLA. Ascolta gli ultimi singoli, scopri le date del tour ed iscriviti alla newsletter per rimanere aggiornato sulla vera country music.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header id="main-header">
+        <div class="header-container">
+            <a href="#" class="logo">JULIUS TRAVELLA</a>
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#bio">Biografia</a></li>
+                    <li><a href="#music">Musica</a></li>
+                    <li><a href="#tour">Concerti</a></li>
+                    <li><a href="#gallery">Galleria</a></li>
+                    <li><a href="#contact">Contatti</a></li>
+                </ul>
+            </nav>
+            <div class="social-links">
+                <a href="#" aria-label="Spotify"><i class="fab fa-spotify"></i></a>
+                <a href="#" aria-label="Apple Music"><i class="fab fa-apple"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+            <button id="mobile-menu-toggle" aria-label="Apri menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-subtitle">Fuori Ora il Nuovo Singolo "COUNTRY MEMORIES"</span>
+            <h1 class="hero-title">JULIUS TRAVELLA</h1>
+            <p class="hero-tagline">Storie vissute, chitarre acustiche ed il calore del sole del sud.</p>
+            <div class="hero-actions">
+                <a href="#music" class="btn btn-primary"><i class="fas fa-play"></i> Ascolta Julius</a>
+                <a href="#tour" class="btn btn-outline"><i class="fas fa-calendar-alt"></i> Date Tour</a>
+            </div>
+        </div>
+        <a href="#bio" class="scroll-down" aria-label="Scorri giù">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- Bio Section -->
+    <section id="bio" class="section-padding">
+        <div class="container grid-2">
+            <div class="bio-image-wrapper">
+                <div class="image-border"></div>
+                <img src="assets/artist.jpg" alt="JULIUS TRAVELLA con la sua chitarra" class="bio-img">
+            </div>
+            <div class="bio-text">
+                <span class="section-subtitle">La Mia Storia</span>
+                <h2 class="section-title">Dalla polvere del Texas ai palchi di tutto il paese</h2>
+                <p>Nato e cresciuto tra le pianure sconfinate, JULIUS TRAVELLA porta nei suoi testi l'autenticità di chi ha vissuto ogni singola parola scritta. Il suo stile unisce le radici del country classico (chitarra acustica e pedal steel) a una produzione moderna e vibrante.</p>
+                <blockquote>
+                    "La musica country non è solo un genere musicale. È il racconto onesto della vita di tutti i giorni, fatta di amori persi, strade polverose e bicchieri sollevati al cielo."
+                </blockquote>
+                <p>Dopo il successo del suo album di debutto, Julius è pronto a tornare sulle scene con sonorità calde, intime e straordinariamente coinvolgenti.</p>
+                <div class="signature">JULIUS TRAVELLA</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Music Player Section -->
+    <section id="music" class="section-padding music-section">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Ascolta l'ultimo Album</span>
+                <h2 class="section-title">COUNTRY MEMORIES</h2>
+            </div>
+            
+            <div class="player-container grid-2-1">
+                <!-- Album & Vinyl Animation -->
+                <div class="album-art-panel">
+                    <div class="vinyl-wrapper">
+                        <div class="vinyl-disk" id="vinyl-disk">
+                            <div class="vinyl-label" style="background-image: url('assets/album_cover.png');"></div>
+                        </div>
+                        <img src="assets/album_cover.png" alt="Copertina Album" class="album-cover" id="album-cover">
+                    </div>
+                    <div class="album-info-mobile">
+                        <h3 id="current-track-title">COUNTRY MEMORIES</h3>
+                        <p id="current-track-artist">JULIUS TRAVELLA</p>
+                    </div>
+                </div>
+
+                <!-- Controls and Tracklist (Embedded SoundCloud Player) -->
+                <div class="player-controls-panel" style="padding: 0; min-height: 380px;">
+                    <iframe class="soundcloud-iframe" width="100%" height="380" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/users/225639097&color=%23d4af37&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false&visual=false" style="border: none; border-radius: 8px; background: transparent; display: block;"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Next Event Section -->
+    <section id="next-event" class="section-padding next-event-section">
+        <div class="container grid-2">
+            <div class="event-image-wrapper">
+                <img src="assets/event_flyer.jpg" alt="Locandina A Taste of Country - Julius & Country Sunshine" class="event-flyer-img">
+            </div>
+            <div class="event-details-box">
+                <span class="section-subtitle">Da Non Perdere</span>
+                <h2 class="section-title">Prossimo Appuntamento</h2>
+                <div class="event-card-content">
+                    <h3 class="event-name">A Taste of Country</h3>
+                    <p class="event-artist"><i class="fas fa-guitar"></i> Live Music con <strong>Julius & Country Sunshine</strong></p>
+                    <div class="event-info-list">
+                        <div class="event-info-item">
+                            <i class="fas fa-calendar-days"></i>
+                            <div>
+                                <strong>Quando</strong>
+                                <p>Venerdì 19 Giugno • dalle 20:30 alle 22:30</p>
+                            </div>
+                        </div>
+                        <div class="event-info-item">
+                            <i class="fas fa-location-dot"></i>
+                            <div>
+                                <strong>Dove</strong>
+                                <p>Ristorante Pizzeria Tenuta Acquasole<br>Mercallo (Va) • Lago di Comabbio</p>
+                            </div>
+                        </div>
+                        <div class="event-info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <strong>Info & Prenotazioni</strong>
+                                <p>Tel: <a href="tel:3488700986" class="event-phone-link">3488700986</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="event-actions" style="margin-top: 2rem; display: flex; gap: 1rem;">
+                        <a href="https://maps.google.com/?q=Ristorante+Pizzeria+Tenuta+Acquasole+Mercallo" target="_blank" class="btn btn-primary"><i class="fas fa-map-location-dot"></i> Indicazioni</a>
+                        <a href="#contact" class="btn btn-outline"><i class="fas fa-envelope"></i> Prenota un Tavolo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Section -->
+    <section id="tour" class="section-padding tour-section">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Vivi l'Esperienza Live</span>
+                <h2 class="section-title">Date del Tour 2026</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Tutti i concerti</button>
+                    <button class="filter-btn" data-filter="it">Italia</button>
+                    <button class="filter-btn" data-filter="eu">Europa</button>
+                </div>
+            </div>
+
+            <div class="tour-list">
+                <!-- Tour Item 1 -->
+                <div class="tour-item" data-location="it">
+                    <div class="tour-date">
+                        <span class="day">12</span>
+                        <span class="month">Lug</span>
+                    </div>
+                    <div class="tour-details">
+                        <h3>Milano, Italia</h3>
+                        <p>Arena Civica Gianni Brera • Festival Country & Blues</p>
+                    </div>
+                    <div class="tour-status">
+                        <span class="badge badge-success">Disponibili</span>
+                    </div>
+                    <div class="tour-actions">
+                        <button class="btn btn-primary buy-ticket-btn" data-city="Milano" data-venue="Arena Civica" data-price="25.00">Biglietti</button>
+                    </div>
+                </div>
+
+                <!-- Tour Item 2 -->
+                <div class="tour-item" data-location="it">
+                    <div class="tour-date">
+                        <span class="day">18</span>
+                        <span class="month">Lug</span>
+                    </div>
+                    <div class="tour-details">
+                        <h3>Firenze, Italia</h3>
+                        <p>Anfiteatro delle Cascine • Summer Concert Series</p>
+                    </div>
+                    <div class="tour-status">
+                        <span class="badge badge-warning">Quasi Esauriti</span>
+                    </div>
+                    <div class="tour-actions">
+                        <button class="btn btn-primary buy-ticket-btn" data-city="Firenze" data-venue="Anfiteatro delle Cascine" data-price="28.00">Biglietti</button>
+                    </div>
+                </div>
+
+                <!-- Tour Item 3 -->
+                <div class="tour-item" data-location="eu">
+                    <div class="tour-date">
+                        <span class="day">02</span>
+                        <span class="month">Ago</span>
+                    </div>
+                    <div class="tour-details">
+                        <h3>Monaco, Germania</h3>
+                        <p>Zenith Halle • European Country Fest</p>
+                    </div>
+                    <div class="tour-status">
+                        <span class="badge badge-success">Disponibili</span>
+                    </div>
+                    <div class="tour-actions">
+                        <button class="btn btn-primary buy-ticket-btn" data-city="Monaco" data-venue="Zenith Halle" data-price="35.00">Biglietti</button>
+                    </div>
+                </div>
+
+                <!-- Tour Item 4 -->
+                <div class="tour-item" data-location="eu">
+                    <div class="tour-date">
+                        <span class="day">07</span>
+                        <span class="month">Ago</span>
+                    </div>
+                    <div class="tour-details">
+                        <h3>Londra, Regno Unito</h3>
+                        <p>O2 Academy Islington • Headline Show</p>
+                    </div>
+                    <div class="tour-status">
+                        <span class="badge badge-danger">Sold Out</span>
+                    </div>
+                    <div class="tour-actions">
+                        <button class="btn btn-disabled" disabled>Esaurito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section-padding gallery-section">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Momenti</span>
+                <h2 class="section-title">Foto & Atmosfera</h2>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="assets/gallery_guitar.png" alt="Chitarra acustica e amplificatore vintage">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Nello Studio</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery_concert.png" alt="Concerto live JULIUS TRAVELLA">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Sul Palco</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/artist.jpg" alt="JULIUS TRAVELLA con la sua chitarra">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Il Ritratto</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/album_cover.png" alt="Copertina Album COUNTRY MEMORIES">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>COUNTRY MEMORIES Cover</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Newsletter Section -->
+    <section id="contact" class="section-padding contact-section">
+        <div class="container grid-2">
+            <!-- Newsletter Sign Up -->
+            <div class="newsletter-box">
+                <span class="section-subtitle">Rimani in Contatto</span>
+                <h2>Unisciti al Clan di Julius</h2>
+                <p>Iscriviti alla newsletter ufficiale per ricevere in anteprima tracce inedite, sconti sul merchandise e date dei concerti vicino a te.</p>
+                <form id="newsletter-form" class="newsletter-form">
+                    <div class="input-group">
+                        <input type="email" id="newsletter-email" placeholder="La tua email migliore..." required>
+                        <button type="submit" class="btn btn-primary">Iscriviti</button>
+                    </div>
+                    <div id="newsletter-success" class="form-feedback success-message"><i class="fas fa-circle-check"></i> Iscrizione avvenuta con successo! Benvenuto a bordo.</div>
+                </form>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-box">
+                <span class="section-subtitle">Booking & Info</span>
+                <h2>Invia un Messaggio</h2>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="contact-name">Nome</label>
+                        <input type="text" id="contact-name" required placeholder="Inserisci il tuo nome">
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-email">Email</label>
+                        <input type="email" id="contact-email" required placeholder="La tua email">
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message">Messaggio</label>
+                        <textarea id="contact-message" rows="4" required placeholder="Come posso aiutarti? (Booking, collaborazioni, ecc.)"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Invia Messaggio</button>
+                    <div id="contact-success" class="form-feedback success-message"><i class="fas fa-circle-check"></i> Messaggio inviato! Ti risponderemo al più presto.</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content text-center">
+            <h2 class="footer-logo">JULIUS TRAVELLA</h2>
+            <p>&copy; 2026 JULIUS TRAVELLA Music. Tutti i diritti riservati.</p>
+            <p class="credits">Disegnato con passione per la musica country.</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="Spotify"><i class="fab fa-spotify"></i></a>
+                <a href="#" aria-label="Apple Music"><i class="fab fa-apple"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Ticket Purchase Modal -->
+    <div id="ticket-modal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-ticket-modal" aria-label="Chiudi">&times;</button>
+            <div class="modal-header">
+                <h2>Acquista Biglietti</h2>
+                <p id="modal-event-details">Milano - Arena Civica</p>
+            </div>
+            <form id="ticket-form">
+                <div class="form-group">
+                    <label for="ticket-quantity">Numero Biglietti</label>
+                    <select id="ticket-quantity">
+                        <option value="1">1 Biglietto</option>
+                        <option value="2" selected>2 Biglietti</option>
+                        <option value="3">3 Biglietti</option>
+                        <option value="4">4 Biglietti</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="buyer-name">Nome Completo</label>
+                    <input type="text" id="buyer-name" required placeholder="Nome e Cognome">
+                </div>
+                <div class="form-group">
+                    <label for="buyer-email">Email per Spedizione Biglietti</label>
+                    <input type="email" id="buyer-email" required placeholder="latuaemail@esempio.com">
+                </div>
+                <div class="ticket-summary">
+                    <span>Prezzo Singolo: <strong id="ticket-unit-price">25.00 €</strong></span>
+                    <span>Totale: <strong id="ticket-total-price">50.00 €</strong></span>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Conferma Prenotazione</button>
+            </form>
+            <div id="ticket-success" class="modal-success-screen">
+                <i class="fas fa-ticket-alt success-icon"></i>
+                <h3>Acquisto Confermato!</h3>
+                <p>I tuoi biglietti sono stati inviati all'indirizzo email specificato.</p>
+                <button class="btn btn-outline" id="btn-close-success">Chiudi</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal for Gallery -->
+    <div id="lightbox-modal" class="lightbox">
+        <button class="close-lightbox" id="close-lightbox" aria-label="Chiudi">&times;</button>
+        <button class="lightbox-nav prev" id="lightbox-prev" aria-label="Precedente"><i class="fas fa-chevron-left"></i></button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Dettaglio galleria">
+            <p id="lightbox-caption"></p>
+        </div>
+        <button class="lightbox-nav next" id="lightbox-next" aria-label="Successiva"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <!-- SoundCloud Widget API -->
+    <script src="https://w.soundcloud.com/player/api.js"></script>
+
+    <!-- Custom Script -->
+    <script src="app.js"></script>
+</body>
+</html>
+
+
